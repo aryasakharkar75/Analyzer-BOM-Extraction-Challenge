@@ -1,0 +1,357 @@
+{
+  "file": "drawing-set-4.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "25",
+              "part_number": "er B12",
+              "description": "spring wash",
+              "material": "spring steel",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "26",
+              "part_number": null,
+              "description": "F-6037",
+              "material": "c15",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "27",
+              "part_number": "1600",
+              "description": "v-belt SPA",
+              "material": "rubber",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "28",
+              "part_number": "M12x300",
+              "description": "anchor bolt",
+              "material": "4.6",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "29",
+              "part_number": "cap screw M10x40",
+              "description": "socket head",
+              "material": "12.9",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "30",
+              "part_number": "M8x8",
+              "description": "grub screw",
+              "material": "45h",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "31",
+              "part_number": null,
+              "description": "F-9574",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "32",
+              "part_number": "nal 35x1.2",
+              "description": "circlip exter",
+              "material": "spring steel",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "2",
+              "part_number": "plate 470x360x10",
+              "description": "motor base MB-100-01 slide rail isa",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "MB-100-02 adjusting",
+              "material": "ms is2062",
+              "quantity": 9,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "MB-100-03 base channel",
+              "material": "F",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "0x110x10",
+              "description": "MB-100-04 stiffener 21 MB-100-05 hex nut M12",
+              "material": "8",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "F-6412 plain washer",
+              "material": "200hv",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": null,
+              "description": "F-2662 spring",
+              "material": "spring stee!",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "40",
+              "part_number": null,
+              "description": "3 socket head",
+              "material": "12.9",
+              "quantity": 16,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": []
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": null,
+              "description": "adjusting",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": null,
+              "description": "MB-300-01 tension",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "MB-300-02 adjusting",
+              "material": "en8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "MB-300-03 hex head",
+              "material": "88",
+              "quantity": 42,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "M8",
+              "description": "F-2207 hex nut M10 F-2869 plain washer",
+              "material": "200hv",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "split pin 4x25",
+              "material": "steel",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "13",
+              "part_number": null,
+              "description": "F-1809 title drawing no.",
+              "material": "6",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": []
+    },
+    {
+      "page": 9,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "5",
+              "part_number": "2012 x",
+              "description": "pulley 0160 grub screw F-3494 v-belt SPA F-3233 taper bush F-86865",
+              "material": "| 6 7 8",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "boms": []
+    },
+    {
+      "page": 11,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": null,
+              "description": "jacking bolt",
+              "material": "ms",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": null,
+              "description": "MB-500-01 adjusting",
+              "material": "eng",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "MB-500-02 motor base",
+              "material": "ms is2062",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "bolt M12x25",
+              "description": "hex head E1048",
+              "material": "8.8",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "M12",
+              "description": "hex nut M8 F-4659 plain washer 5783",
+              "material": "200hv",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "13",
+              "part_number": null,
+              "description": "title drawing no.",
+              "material": "11",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "boms": []
+    },
+    {
+      "page": 13,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": null,
+              "description": "spacer",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": null,
+              "description": "MB-600-01",
+              "material": "neoprene 60sh",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "bolt M10x40",
+              "description": "hex head 9634",
+              "material": "8.8",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "600",
+              "part_number": "zinc plated.",
+              "description": "dimensions tolerances fasteners to be mesh",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

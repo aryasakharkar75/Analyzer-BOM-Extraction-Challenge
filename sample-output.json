@@ -1,0 +1,19 @@
+{
+  "file": "drawing-set-1.pdf",
+  "pages": [
+    { "page": 1, "boms": [] },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": "XYZ-100-000",
+          "rows": [
+            { "item": "1", "part_number": "XYZ-100-001", "description": "BASE PLATE 300x200x10", "material": "S275JR", "quantity": 1, "extra": { "remarks": "BURN TO SIZE" } },
+            { "item": "2", "part_number": "ISO 4017 M10x30", "description": "HEX HEAD BOLT", "material": "8.8", "quantity": 8, "extra": {} },
+            { "item": "3", "part_number": null, "description": "GREASE, LITHIUM, EP2", "material": null, "quantity": "AR", "extra": {} }
+          ]
+        }
+      ]
+    }
+  ]
+}

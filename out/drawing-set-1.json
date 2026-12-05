@@ -1,0 +1,460 @@
+{
+  "file": "drawing-set-1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": []
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "14",
+              "part_number": "KMW-200-007",
+              "description": "MOUNTING FOOT 350x330x10",
+              "material": "S275JR",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "13",
+              "part_number": "KMW-200-006",
+              "description": "BASE PLATE 230x160x12 LIFTING LUG 420x270x8",
+              "material": "S275JR",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "11",
+              "part_number": "KMW-200-004",
+              "description": "COUPLING HUB Ø60xØ50x12",
+              "material": "EN8",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "KMW-200-003",
+              "description": "END CAP Ø100xØ90x25",
+              "material": "POM-C",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "KMW-200-002",
+              "description": "KEEPER PLATE 110x70x16",
+              "material": "S275JR",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "KMW-200-001",
+              "description": "SHIM 650x300x2",
+              "material": "SS304",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "KMW-200-900",
+              "description": "SPACER SET",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "KMW-260-000",
+              "description": "SHAFT ASSY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "KMW-250-000",
+              "description": "BELT GUARD ASSY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "KMW-240-000",
+              "description": "DRIVE PULLEY ASSY BASE FRAME WELDMENT NON-DRIVE END BEARING DRIVE END BEARING ASSY 2026-07-02 2026-07-02 TITLE PLUMMER 2026-07-02",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        },
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "25",
+              "part_number": "DIN 71412 AM8x1",
+              "description": "GREASE NIPPLE",
+              "material": "STEEL ZP",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "24",
+              "part_number": "ISO 4026 M5x8",
+              "description": "GRUB SCREW",
+              "material": "45H",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "23",
+              "part_number": "DIN 127 B16",
+              "description": "SPRING WASHER",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "22",
+              "part_number": "ISO 7089 M16",
+              "description": "PLAIN WASHER",
+              "material": "200HV",
+              "quantity": 16,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "3",
+              "part_number": "KMW-210-003",
+              "description": "SPACER SLEEVE Ø100xØ92x60",
+              "material": "EN8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "KMW-210-004",
+              "description": "SEAL CARRIER Ø100xØ85x25",
+              "material": "EN-GJL-250",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "KMW-210-005",
+              "description": "BASE PLATE 120x120x25",
+              "material": "S275JR",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "DIN 127 B16",
+              "description": "SPRING WASHER",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "ISO 4762 M10x40",
+              "description": "SOCKET HEAD CAP SCREW",
+              "material": "12.9",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "6207-2RS",
+              "description": "DEEP GROOVE BALL BEARING",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "DIN 471 30x1.75",
+              "description": "CIRCLIP EXTERNAL",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "ISO 3601 63x3.5",
+              "description": "O-RING",
+              "material": "NBR 70",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "11",
+              "part_number": "DIN 3760 A30x52x7",
+              "description": "OIL SEAL 10",
+              "material": "NBR",
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "boms": []
+    },
+    {
+      "page": 5,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BEARING",
+              "description": "A | FIRST ISSUE 2026-07-02 RK",
+              "material": "HOUSING 185x100x65 EN-GJL-250",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "boms": []
+    },
+    {
+      "page": 7,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "8",
+              "part_number": "KMW-230-008",
+              "description": "FOOT PLATE 210x140x8",
+              "material": "S355J2",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "KMW-230-007",
+              "description": "BRACE RHS 80x40x4 x 300",
+              "material": "LG IS 2062 E250",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "KMW-230-006",
+              "description": "TOP BEAM ISMC 125 x 600",
+              "material": "LG IS 2062 E250",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "KMW-230-005",
+              "description": "LEG ISMC 100 x 575 LG",
+              "material": "IS 2062 E250",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "KMW-230-004",
+              "description": "CROSS MEMBER SHS 50x50x4",
+              "material": "x 550 LG IS 2062 E250",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "KMW-230-003",
+              "description": "GUSSET 400x50x12",
+              "material": "S275JR",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "KMW-230-002",
+              "description": "STIFFENER 290x290x16",
+              "material": "S275JR",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "1",
+              "part_number": "KMW-230-001",
+              "description": "BASE PLATE 190x160x25 2",
+              "material": "IS 2062 E250",
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "boms": []
+    },
+    {
+      "page": 9,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "KMW-260-001",
+              "description": "MAIN SHAFT Ø",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "KMW-260-002",
+              "description": "COLLAR Ø72x",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "DIN 471 25x1.2",
+              "description": "CIRCLIP EXTE",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "DIN 6885 A8x7x32",
+              "description": "PARALLEL KE",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "KMW-240-001",
+              "description": "V-BELT PULLEY Ø200 1-SPA",
+              "material": "EN-GJL-250",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "ISO 4026 M6x10",
+              "description": "GRUB SCREW",
+              "material": "45H",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "DIN 6885 A12x8x32",
+              "description": "PARALLEL KEY",
+              "material": "C45",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "SPA 1250",
+              "description": "V-BELT",
+              "material": "RUBBER",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "2012 x 30",
+              "description": "TAPER BUSH",
+              "material": "CAST IRON",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "boms": []
+    },
+    {
+      "page": 12,
+      "boms": []
+    },
+    {
+      "page": 13,
+      "boms": []
+    },
+    {
+      "page": 14,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "3",
+              "part_number": "ISO 3601 63x3",
+              "description": "O-RING",
+              "material": "NBR 70",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "KMW-290-002",
+              "description": "SHIM 200x150x2",
+              "material": "GI SHEET 1.6",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "1",
+              "part_number": "KMW-290-001",
+              "description": "SPACER SLEEVE Ø80xØ65x10",
+              "material": "C45",
+              "quantity": 4,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
